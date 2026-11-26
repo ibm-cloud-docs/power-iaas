@@ -33,15 +33,8 @@ Use these release notes to learn about the latest changes to {{site.data.keyword
 {: release-note}
 
 End of support reminder for public subnets in the Chennai region
-:   From 10 December 2026, you can no longer create deployments that use classic-based public subnets in the Chennai (CHE) region. Existing deployments continue to operate till 30 June 2027. After 30 June 2027, workloads that use public subnets in Chennai region might lose internet connectivity. To avoid disruption, migrate to virtual private cloud (VPC) connectivity with a transit gateway before 30 June 2027. For more information, see [Public network connectivity for {{site.data.keyword.powerSys_notm}}](/docs/power-iaas?topic=power-iaas-powervs-public-network-setup).
-{: important}
-
-End-of-Life reminder for IBM i 7.2, RHEL 9.4 general purpose, and RHEL 8.6 SAP OS images
-:   The end of support date for the IBM i 7.2 operating system is 30 April 2026. Stock images for IBM i 7.2 are scheduled to be removed from the {{site.data.keyword.powerSys_notm}} image library starting from 1 May 2026. Existing VSIs that are deployed using these stock images can continue to operate without interruption. To receive continued support and maintenance from IBM, update your VSIs to a supported operating system version. For more information about the IBM i end of support guidelines, see [IBM i Release Life Cycle](https://www.ibm.com/support/pages/release-life-cycle). For more information about the available operating system stock images, see [Operating systems supported in IBM Power Virtual Server](/docs/power-iaas?topic=power-iaas-operating-systems-powervs).
-{: important}
-
-End-of-Life reminder for IBM i 7.2, RHEL 9.4 general purpose, and RHEL 8.6 SAP OS images
-:   The end of support date for the IBM i 7.2 operating system is 30 April 2026. Stock images for IBM i 7.2 are scheduled to be removed from the {{site.data.keyword.powerSys_notm}} image library starting from 1 May 2026. Existing VSIs that are deployed using these stock images can continue to operate without interruption. To receive continued support and maintenance from IBM, update your VSIs to a supported operating system version. For more information about the IBM i end of support guidelines, see [IBM i Release Life Cycle](https://www.ibm.com/support/pages/release-life-cycle). For more information about the available operating system stock images, see [Operating systems supported in IBM Power Virtual Server](/docs/power-iaas?topic=power-iaas-operating-systems-powervs).
+    :   From 10 December 2026, you can no longer create deployments that use classic-based public subnets in the Chennai (CHE) region. Existing deployments continue to operate till 30 June 2027. After 30 June 2027, workloads that use public subnets in Chennai region might lose internet connectivity. To avoid disruption, migrate to virtual private cloud (VPC) connectivity with a transit gateway before 30 June 2027. For more information, see [Public network connectivity for {{site.data.keyword.powerSys_notm}}](/docs/power-iaas?topic=power-iaas-powervs-public-network-setup).
+    {: important}
 
 ## October 2026
 {: #October-2026}
