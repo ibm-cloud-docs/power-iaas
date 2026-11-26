@@ -22,10 +22,6 @@ Use these release notes to learn about the latest changes to {{site.data.keyword
 
 
 
-
-
-
-
 ## November 2026
 {: #November-2026}
 
