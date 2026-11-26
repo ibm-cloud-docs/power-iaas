@@ -3,7 +3,7 @@
 copyright:
   years: 2019, 2026 
 
-lastupdated: "2026-09-22"
+lastupdated: "2026-11-26"
 
 keywords: port forwarding, ibm i virtual machine, putty session, tcp servers
 
@@ -168,7 +168,7 @@ https://127.0.0.1:2005/ibm/console/login.do?action=secure
 ```
 {: pre}
 
-To enable ICC to use an SSL connection to IBM Cloud Object Storage, which IBM Cloud Object Storage requires, see [Configuring Cloud Storage Solutions file transfer encryption](https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_72/icc/topics/iccutsk_config_ssl.htm){: external}.
+To enable ICC to use an SSL connection to IBM Cloud Object Storage, which IBM Cloud Object Storage requires, see [Configuring Cloud Storage Solutions file transfer encryption](https://www.ibm.com/docs/en/i/7.3.0?topic=encryption-configuring-cloud-storage-solutions-file-transfer){: external}.
 
 ### Configuring ACS
 {: #configuring-acs}

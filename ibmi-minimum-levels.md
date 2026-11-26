@@ -3,7 +3,7 @@
 copyright:
   years: 2019, 2026 
 
-lastupdated: "2026-09-22"
+lastupdated: "2026-11-26"
 
 keywords: ibm i, program temporary fixes
 
@@ -45,7 +45,7 @@ Ensure that your IBM i image includes the necessary code levels for the Power sy
 
 
 
-For more information on installing PTF packages, see [Installing cumulative PTF packages](https://www.ibm.com/docs/en/i/7.6.0?topic=scenario-installing-cumulative-ptf-packages){: external}. The `SNDPTFORD` command can also be used to send PTFs to the system, see [Send PTF Order (SNDPTFORD)](https://www.ibm.com/docs/en/i/7.6.0?topic=s-send-program-temporary-fix-order){: external}.
+For more information on installing PTF packages, see [Installing cumulative PTF packages](https://www.ibm.com/docs/en/i/7.6.0?topic=scenario-installing-cumulative-ptf-packages){: external}. The `SNDPTFORD` command can also be used to send PTFs to the system, see [Send PTF Order (SNDPTFORD)](https://www.ibm.com/docs/en/i/7.6.0?topic=s-send-program-temporary-fix-order-sndptford){: external}.
 
 When you use an IBM i custom image, these PTFs must be installed along with the software that is required for `Cloud-Init`. For more information, see [Cloud-Init Support for IBM i](https://www.ibm.com/support/pages/node/1166194){: external}.
 For an overview of IBM i fix concepts and terms, see [Fixes concepts and terms](https://www.ibm.com/docs/en/i/7.6.0?topic=fixes-concepts-terms){: external}.
