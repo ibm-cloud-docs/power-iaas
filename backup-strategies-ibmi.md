@@ -3,7 +3,7 @@
 copyright:
   years: 2019, 2026 
 
-lastupdated: "2026-11-02"
+lastupdated: "2026-11-30"
 
 keywords: backup strategies, cos, brms, icc, veeam for aix, ibm spectrum support, cloud setup, direct link, reverse proxy
 
@@ -92,9 +92,9 @@ The typical IBM i customer uses the following flow to back up LPARs and objects:
 2. Connect to IBM Cloud Object Storage by following the steps that are mentioned in [Using Cloud Object Storage](/docs/power-iaas?topic=power-iaas-additional-backup-strategies#cos-over-directlink).
 3. Complete the back up to Cloud Object Storage by choosing the speed and resiliency that is required.
 
-   - [Working with ICC](https://www.ibm.com/docs/en/i/7.2.0?topic=guide-working-files-in-cloud-storage-solutions){: external}
-   - [BRMS with Cloud Storage Solutions for i considerations and requirements](https://www.ibm.com/docs/en/i/7.6.0?topic=ssw_ibm_i_76/rzai8/rzai8brmscloudrequireandconsider.html){: external}
-   - [Data backup and recovery by using BRMS and IBM Cloud Storage Solutions for i](https://www.ibm.com/docs/en/i/7.6.0?topic=ssw_ibm_i_76/rzai8/rzai8backupandrecoveryusingBRMSandICC.html){: external}
+   - [Working with files in Cloud Storage Solutions](https://www.ibm.com/docs/en/i/7.5.0?topic=guide-working-files-in-cloud-storage-solutions){: external}
+   - [BRMS with Cloud Storage Solutions for i considerations and requirements](https://www.ibm.com/docs/en/i/7.5.0?topic=i-brms-cloud-storage-solutions-considerations-requirements){: external}
+   - [Data backup and recovery by using BRMS and IBM Cloud Storage Solutions for i](https://www.ibm.com/docs/en/i/7.5.0?topic=ubcssi-data-backup-recovery-using-brms-cloud-storage-solutions-i){: external}
 
 For a complete tutorial on backing up and restoring IBM i VM data, see [Backing up and restoring data in an IBM i VM](https://cloud.ibm.com/media/docs/downloads/power-iaas-tutorials/PowerVS_IBMi_Backups_Tutorial_v1.pdf){: external}.
 

@@ -3,7 +3,7 @@
 copyright:
   years: 2020, 2026 
 
-lastupdated: "2026-11-02"
+lastupdated: "2026-11-26"
 
 keywords: rhel, using RHEL with PowerVS, Linux, NAT, SNAT
 
@@ -64,13 +64,13 @@ You cannot contact the Red Hat-based repository and download the appropriate sof
 
 1. To buy an RHEL subscription, see [Red Hat Enterprise Linux Server](https://www.redhat.com/en/store/red-hat-enterprise-linux-ibm-power-little-endian){: external}.
 
-2. To register your system, see [Quick Registration for RHEL](https://docs.redhat.com/en/documentation/subscription_central/1-latest/html-single/getting_started_with_rhel_system_registration/index){: external}.
+2. To register your system, see [Quick Registration for RHEL](https://access.redhat.com/kb/253273){: external}.
 
 
 ## Capturing and importing an RHEL image
 {: #import-rhel-image}
 
-To use RHEL within {{site.data.keyword.powerSys_notm}}, you can use the [IBM Power Virtualization Center (PowerVC)](https://www.ibm.com/support/knowledgecenter/en/SSXK2N_1.4.4/com.ibm.powervc.standard.help.doc/powervc_images_hmc.html){: external} to capture your Linux image, then [import it](/docs/power-iaas?topic=power-iaas-deploy-custom-image) as an Open Virtualization Appliance (OVA) file. You must also bring your own license. If you cannot use PowerVC to capture an image, see the [Power OVA image capture](/docs/power-iaas?topic=power-iaas-linux-deployment#vios-capture) instructions.
+To use RHEL within {{site.data.keyword.powerSys_notm}}, you can use the [IBM Power Virtualization Center (PowerVC)](https://www.ibm.com/docs/en/powervc-cloud/2.3.3){: external} to capture your Linux image, then [import it](/docs/power-iaas?topic=power-iaas-deploy-custom-image) as an Open Virtualization Appliance (OVA) file. You must also bring your own license. If you cannot use PowerVC to capture an image, see the [Power OVA image capture](/docs/power-iaas?topic=power-iaas-linux-deployment#vios-capture) instructions.
 
 ## Linux networking
 {: #linux-networking}

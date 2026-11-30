@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026 
-lastupdated: "2026-11-23"
+lastupdated: "2026-11-26"
 
 ---
 
@@ -80,7 +80,7 @@ New commands
 
     - [ibmcloud pi route](/docs/power-iaas?topic=power-iaas-power-iaas-cli-on-prem#ibmcloud-pi-route): You can use this command to create, delete, get, and list routes for {{site.data.keyword.on-prem-fname}} in {{site.data.keyword.on-prem}}.
 
-    - [ibmcloud pi vpmem-volume update](/docs/power-iaas?topic=power-iaas-power-iaas-cli-on-prem#ibmcloud-pi-vpmem-volume-update): You can use this command to update the names of the virtual persistent memory (vPMEM) volumes.
+    - [ibmcloud pi instance vpmem-volume update](/docs/power-iaas?topic=power-iaas-power-iaas-cli-on-prem#ibmcloud-pi-instance-vpmem-volume-update): You can use this command to update the names of the virtual persistent memory (vPMEM) volumes.
 
 New options
 :   The following options are added to the existing CLI commands:
@@ -223,7 +223,7 @@ Updated commands
     - Added `State` to the image output.
     - Added `CRN` to the volume snapshot output.
     - Added the `sr3` filter based on the [ibmcloud pi instance sap list --prefix](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-sap-list) option to filter on s1122 and e1150 profiles.
-    - Updated the [ibmcloud pi snapshot update](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-snapshot-update) output.
+    - Updated the [ibmcloud pi instance snapshot update](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-snapshot-update) output.
     - Updated the use of `Creation Date` and `Last Update` dates to be consistent across all outputs.
 
 
@@ -398,7 +398,7 @@ New options
     * Added `--boot-volume` option to [ibmcloud pi instance volume attach](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-volume-attach) command. Use this to attach a boot volume to an instance.
 
 What's changed
-:   * [ibmcloud pi snapshot](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-snapshot) command and subcommands have been deprecated. Please use [ibmcloud pi instance snapshot](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-snapshot) command family instead.
+:   * [ibmcloud pi instance snapshot](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-snapshot) command and subcommands have been deprecated. Please use [ibmcloud pi instance snapshot](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-snapshot) command family instead.
     * Clarified usage of [ibmcloud pi instance console list](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-console-list), [ibmcloud pi instance capture create](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-capture-create) and [ibmcloud pi job list](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-job-list) commands.
     * Minor wording improvements to several command and options.
 
@@ -461,141 +461,3 @@ New CLI version `v1.1.0` available. The {{site.data.keyword.powerSys_notm}} CLI 
 
     Bug Fixes
     :   Fixed issue in `instance-update` command when `--virtual-optical-device` option is not used.
-
-## December 2023
-{: #dec-2023}
-
-New CLI version `0.7.0` available. Here are the changes for the new CLI version:
-
-New command
-:   - [List all storage tiers for the targeted region](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-storage-tiers): List all storage tiers for the targeted region.
-
-New options
-:   - A `--virtual-optical-device` option is added in [Update a server instance](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-update) command: Use this to attach a virtual optical device to this instance. Valid value is "attach".
-    - A `--mtu` option is added in [Create a private network](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-network-create-private) command: Use this is to define the Maximum Transmission Unit. The default value is 1450.
-    - A `--mtu` option is added in [Create a public network](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-network-create-public) command: Use this is to define the Maximum Transmission Unit. The default value is 1450.
-    - A `--target-tier` option is added in [Perform an action on a volume](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-action) command:  Use this to change the storage tier of the volume (use [List all storage tiers for the targeted region](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-storage-tiers) to see available storage tiers in the targeted region). `Tier5k` volumes cannot exceed 200 GB.
-
-What's Changed
-:   - New custom deployment type - `VMNoStorage` for [Create a server instance](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-create) command.
-    - Deprecate `--jumbo` option in [Create a public network](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-network-create-public) and [Create a private network](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-network-create-private) commands.
-    - New Power Edge Router (PER) details field when using the `workspace` command.
-
-## November 2023
-{: #nov-2023}
-
-New CLI version `0.6.0` available. Here are the new changes for the new CLI version:
-   * New commands - [Create a workspace](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-workspace-create) and [Delete a workspace](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-workspace-delete) added.
-
-
-New CLI version `0.5.0` available. Here are the new changes for the new CLI version:
-   * New `--user-data` option added in the [instance-create](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-create) command.
-   * New command [datacenter](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-datacenter) and [datacenters](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-datacenters) added.
-   * Deprecated `service-list` command in favor of new [workspace](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-workspace) and [workspaces](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-workspaces) commands.
-
-## September 2023
-{: #sep-2023}
-
-- Added s1022 in `sys-type value` for [Create a server instance](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-create) and [Create a virtual tape library](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-virtual-tape-library-create) commands.
-
-## 2022
-{: #2022}
-
-### December 2022
-{: #dec-2022}
-
-- You can now get new error messages for undefined response codes for new service endpoint response codes.
-
-### September 2022
-{: #sept-2022}
-
-- You can now use shared processor pool that uses CLI. The following are new commands for shared processor pools:
-    - [View details of a shared processor pool](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-shared-processor-pool)
-    - [Create a shared processor pool](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-shared-processor-pool-create)
-    - [Delete a shared processor pool](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-shared-processor-pool-delete)
-    - [Update a shared processor pool](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-shared-processor-pool-update)
-    - [List all shared processor pools](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-shared-processor-pools)
-    - [View details of a shared processor pool placement group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-spp-placement-group)
-    - [Create a shared processor pool placement group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-spp-placement-group-create)
-    - [Delete a shared processor pool placement group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-spp-placement-group-delete)
-    - [Add a shared processor pool to the placement group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-spp-placement-group-member-add)
-    - [Remove a shared processor pool from the placement group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-spp-placement-group-member-remove)
-    - [List all shared processor pool placement groups](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-spp-placement-groups)
-
-- The command [Create a server instance](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-create) is updated to include the following new options for SPP and Epic:
-    - *shared-processor-pool value*
-    - *deployment-type value*
-
-- You can now use global replication service by using CLI. The following commands are added new for global replication service:
-    - [List disaster recovery locations for the current region or all regions](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-disaster-recovery-locations)
-    - [Perform an action on a volume](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-action)
-    - [Get a list of flash copy mappings of a volume directly from primary storage host.](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-flash-copy-mapping)
-    - [View details of a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group)
-    - [Create a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group-create)
-    - [Delete a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group-delete)
-    - [Get all remote copy relationships for each volume in a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group-remote-copy-relationships)
-    - [Reset a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group-reset)
-    - [List all volume groups](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-groups)
-    - [Start a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group-start)
-    - [Stop a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group-stop)
-    - [View storage details of a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group-storage-details)
-    - [Update a volume group](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-group-update)
-    - [Get the information of volume onboarding operation](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-onboarding)
-    - [Create a volume onboarding operation](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-onboarding-create)
-    - [List all volume onboarding operations](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-onboardings)
-    - [Get the remote copy relationship information of a volume](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-remote-copy-relationship)
-
-- The command [Create a volume](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-create) is updated to include a new option *replication-enabled*.
-
-- The description of [Create a new SAP PVM Instance](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-sap-create-instance) is changed for HANA images.
-
-
-### July 2022
-{: #Jul-2022}
-
-- You can now use [Transit Gateway](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-connection-create) to interconnect your {{site.data.keyword.powerSys_notm}} to the {{site.data.keyword.cloud_notm}} classic and Virtual Private Cloud (VPC).
-
-### April 2022
-{: #apr-2022}
-
-- Provisioning VTL instances is temporarily disabled.
-
-## 2021
-{: #2021}
-
-### December 2021
-{: #dec-2021}
-
-- You can now use [Storage pools](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-create) to set affinity policies by using CLI.
-- You can now use [Create connection](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-connection-create) to set a 10 Gbps speed for your Cloud connection by using CLI.
-- You can now use [Placement Groups](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-placement-group-create) to create placement groups and add VMs to set policies by using CLI.
-
-
-### October 2021
-{: #oct-2021}
-
-- You can now use [VPN](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-vpn-connection-create) to create VPN connection by using CLI.
-- You can now use [VPN IKE policies](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-vpn-ike-policies) to create an IKE policy for the VPN connection by using CLI.
-- You can now use [VPN IKE policies](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-vpn-ike-policies) to create an IPsec policy for the VPN connection by using CLI.
-
-
-### September 2021
-{: #sep-2021}
-
-- You can now use [Import Image](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-image-import) to Import an image from IBM Cloud Object Storage by using CLI.
-- You can now use [Jobs](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-job) to View details of a job by using CLI.
-- You can now use [Console language](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-update-console-language) to update Language to Japanese.
-
-### May 2021
-{: #may-2021}
-
-- You can now use [Cloud connection](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-connection-create) to automate the way you connect your Power Systems Virtual Server instances to the IBM Cloud resources by using CLI.
-
-### March 2021
-{: #mar-2021}
-
-- You can now manage [snapshots](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-snapshots) of a cloud instance by using the CLI.
-- You can create and list [SAP profiles](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-sap-list) by using CLI.
-- You can [list of available system pools](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-system-pool) within a particular data center by using CLI.
-- You can [attach](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-connection-attach-network), [detach](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-connection-detach-network), or [list all the attached networks](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-instance-networks) to an instance.
-- Added image-import progress (task) monitoring.

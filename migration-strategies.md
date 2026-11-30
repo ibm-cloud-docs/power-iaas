@@ -3,7 +3,7 @@
 copyright:
   years: 2019, 2026 
 
-lastupdated: "2026-11-02"
+lastupdated: "2026-11-30"
 
 keywords: migration strategies, cos, mass data migration, pwoervc, backup and restore, replication, aspera, mksysb, aws cli, pip, yum
 
@@ -50,7 +50,7 @@ The following high-level steps detail how to migrate your OS and data from an {{
 
 Refer to this documentation on migrating [IBM i to the Cloud by using BRMS and Cloud Storage Solutions with FTP](https://cloud.ibm.com/media/docs/downloads/power-iaas/IBMi_BRMS_ICC.pdf){: external}.
 
-For more information, see [Data backup and recovery by using BRMS and IBM Cloud Storage Solutions for i](https://www.ibm.com/support/knowledgecenter/en/ssw_ibm_i_74/rzai8/rzai8backupandrecoveryusingBRMSandICC.htm){: external} and [BRMS with Cloud Storage Solutions for i considerations and requirements](https://www.ibm.com/docs/en/i/7.6.0?topic=ssw_ibm_i_76/rzai8/rzai8brmscloudrequireandconsider.html){: external}.
+For more information, see [Data backup and recovery by using BRMS and IBM Cloud Storage Solutions for i](https://www.ibm.com/docs/en/i/7.5.0?topic=ubcssi-data-backup-recovery-using-brms-cloud-storage-solutions-i){: external} and [BRMS with Cloud Storage Solutions for i considerations and requirements](https://www.ibm.com/docs/en/i/7.5.0?topic=i-brms-cloud-storage-solutions-considerations-requirements){: external}.
 
 
 
@@ -68,5 +68,5 @@ To use network monitoring and automated failover, you need a license for IBM Pow
 
 For more information about geographic mirroring, see the following resources:
 
-- [Geographic mirroring](https://www.ibm.com/docs/en/i/7.6.0?topic=ssw_ibm_i_76/rzaue/rzalygeographicmirror.html){: external}
+- [Planning geographic mirroring](https://www.ibm.com/docs/en/i/7.6.0?topic=resiliency-planning-geographic-mirroring){: external}
 - [IBM PowerHA SystemMirror for i: Using Geographic Mirroring](https://www.redbooks.ibm.com/redbooks/pdfs/sg248401.pdf){: external}
