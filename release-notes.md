@@ -3,7 +3,7 @@
 copyright:
   years: 2019, 2026
 
-lastupdated: "2026-11-27"
+lastupdated: "2026-11-30"
 
 keywords: release notes, announcements, feature updates, changes, power virtual server, IBM data center, Client location
 
@@ -25,8 +25,15 @@ Use these release notes to learn about the latest changes to {{site.data.keyword
 ## November 2026
 {: #November-2026}
 
+### 30 November 2026
+{: #power-iaas-nov3026}
+{: release-note}
 
-
+Stock images support
+:   * The following SUSE Linux Enterprise Server (SLES) stock images are removed from the {{site.data.keyword.powerSys_notm}} data centers because the OS levelS are no longer supported:
+        - SLES 15 SP4 for SAP HANA (SLES15-SP4-SAP)
+        - SLES 15 SP4 for SAP NetWeaver (SLES15-SP4-SAP-NETWEAVER)
+        - SLES 15 SP6 general purpose (SLES15-SP6)
 
 ### 25 November 2026
 {: #power-iaas-nov2526}
@@ -194,7 +201,7 @@ Networking enhancements
 {: release-note}
 
 in-mum-1 and in-mum-2 zones in {{site.data.keyword.off-prem}}
-:   {{site.data.keyword.powerSys_notm}} offers the `in-mum-1` and `in-mum-2` zones as data centers in Mumbai, India. For more information about the data center capabilities, see the **Data center capabilities** section on the [Power with the benefits of distributed hybrid infrastructure](https://cloud.ibm.com/power/overview#:~:text=Data%20center%20capabilities){: external} page.
+:   {{site.data.keyword.powerSys_notm}} offers the `in-mum-1` and `in-mum-2` zones as data centers in Mumbai, India. For more information about the data center capabilities, see the **Data center capabilities** section on the [Power with the benefits of distributed hybrid infrastructure](https://cloud.ibm.com/power/overview){: external} page.
 
 ### 9 June 2026
 {: #power-iaas-jun0926}

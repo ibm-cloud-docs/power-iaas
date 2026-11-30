@@ -3,7 +3,7 @@
 copyright:
   years: 2019, 2026 
 
-lastupdated: "2026-11-26"
+lastupdated: "2026-11-30"
 
 keywords: migration strategies, cos, mass data migration, pwoervc, backup and restore, replication, aspera, mksysb, aws cli, pip, yum
 
@@ -68,5 +68,5 @@ To use network monitoring and automated failover, you need a license for IBM Pow
 
 For more information about geographic mirroring, see the following resources:
 
-- [Planning geographic mirroring](https://www.ibm.com/docs/en/i/7.6.0?topic=ssw_ibm_i_76/rzaue/rzalygeographicmirror.html){: external}
+- [Planning geographic mirroring](https://www.ibm.com/docs/en/i/7.6.0?topic=resiliency-planning-geographic-mirroring){: external}
 - [IBM PowerHA SystemMirror for i: Using Geographic Mirroring](https://www.redbooks.ibm.com/redbooks/pdfs/sg248401.pdf){: external}
