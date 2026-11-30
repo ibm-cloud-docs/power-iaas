@@ -3,7 +3,7 @@
 copyright:
   years: 2025, 2026
 
-lastupdated: "2026-11-25"
+lastupdated: "2026-11-30"
 
 keywords: Global Replication Services, GRS, configure GRS, pricing for GRS, GRS APIs,
 
@@ -1001,6 +1001,15 @@ The impacts of GRS on {{site.data.keyword.powerSys_notm}} operations are as foll
     - [Clone a volume by using API](/docs/apis/power-cloud#pcloud-v2-volumesclone-execute-post){: external}.
     - [Clone a volume by using CLI](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-clone){: external}.
     - [Clone a volume by using Terraform](https://registry.terraform.io/providers/IBM-Cloud/ibm/latest/docs/resources/pi_volume_clone){: external}.
+
+
+
+
+- The FlashCopy mappings that the system returns for a boot volume depend on whether the boot volume is replication-enabled. To get the list of FlashCopy mappings, call the [Get a list of flashcopy mappings of a given volume](/docs/apis/power-cloud#pcloud-cloudinstances-volumes-flashcopymappings-ge){: external} API method or run the [`ibmcloud pi volume flash-copy-mapping`](/docs/power-iaas?topic=power-iaas-power-iaas-cli-reference-v1#ibmcloud-pi-volume-flash-copy-mapping){: external} command:
+
+    - For a replication-enabled boot volume, the FlashCopy relationship remains synchronized as a part of the replication workflow. The output continues to display the copy progress.
+
+    - For a non-replication-enabled boot volume, the system removes the FlashCopy mapping when the background copy completes. After the system removes the mapping, the API method and the CLI command return an empty list. An empty list is expected and does not indicate an error.
 
 
 
